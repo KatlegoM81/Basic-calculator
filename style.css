@@ -1,0 +1,37 @@
+table{
+    color: white;
+    border-collapse: collapse;
+    text-align: center;
+    font: normal 3em Arial, Helvetica, sans-serif;
+}
+
+tr{
+    height: 16.02vh;
+    background-color: #4e494d;
+}
+
+td{
+    width: 25w;
+    border: 1px solid #4e494d;
+}
+
+#inputbox{
+    background-color: #4e494d;
+    text-align: right;
+    width: 99%;
+    font-size: 2em;
+    color: white;
+    border: 0px;
+}
+
+.digitBtn{
+    background-color: #807e80;
+}
+
+.color{
+    background-color: #ff9e06;
+}
+
+#diffColor{
+    background-color: #656165;
+}
